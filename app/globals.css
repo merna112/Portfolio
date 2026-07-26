@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --background: 0 0% 98%;
+    --foreground: 224 24% 12%;
+    --surface: 0 0% 100%;
+    --surface-foreground: 224 24% 12%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 223 12% 44%;
+    --border: 220 14% 88%;
+    --ring: 221 83% 55%;
+    --primary: 221 83% 55%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 220 16% 92%;
+    --secondary-foreground: 224 24% 12%;
+    --accent: 262 83% 58%;
+    --accent-foreground: 0 0% 100%;
+    --success: 145 63% 42%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 224 24% 12%;
+    --danger: 0 84% 60%;
+    --danger-foreground: 0 0% 100%;
+    --shadow: 222 32% 12%;
+    --radius-sm: 0.5rem;
+    --radius-md: 0.75rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.5rem;
+}
+
+* {
+    border-color: hsl(var(--border));
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(circle at top, hsl(var(--primary) / 0.08), transparent 30%),
+        linear-gradient(180deg, hsl(var(--background)) 0%, hsl(var(--background)) 100%);
+    color: hsl(var(--foreground));
+    font-feature-settings: "ss01" on, "cv01" on, "cv02" on;
+}
+
+::selection {
+    background: hsl(var(--primary) / 0.15);
+    color: hsl(var(--foreground));
+}
